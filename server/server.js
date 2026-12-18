@@ -80,6 +80,10 @@ app.get("/api/supabase-test", (req, res) => {
   }
 });
 
+// Validate UUID session IDs
+const SESSION_ID_REGEX =
+  /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
+
 // Store latest code state and revision for each session
 const sessionCodeStates = new Map();
 
