@@ -33,6 +33,7 @@ const corsOptions = {
 
 // Express middleware
 app.use(cors(corsOptions));
+app.options(/.*/, cors(corsOptions));
 
 app.use(express.json());
 
